@@ -1,6 +1,6 @@
 # Barış Tan Ünal
 
-> AI researcher in the making: LLMs, retrieval and evaluation, with a soft spot for systems that run close to the metal.
+> AI researcher in the making, working on LLMs, retrieval and evaluation.
 > M.Sc. Artificial Intelligence & Data Analytics @ Politecnico di Torino
 
 [LinkedIn](https://www.linkedin.com/in/btunal/) · btanunal@gmail.com · Torino, Italy
@@ -24,10 +24,10 @@ Column already groups articles into short-lived event clusters. I'm researching 
 |---|---|---|
 | [Scaling Multi-Turn RAG](https://github.com/merttoprak1/MTRAGEval-Evaluating-Multi-Turn-RAG-Conversations) | **SemEval-2026** system paper. Query rewriting + reranking lifted retrieval nDCG@3 by 37% | Python, Qdrant, BGE reranker, Streamlit |
 | [AI Risks for Non-Human Life](https://github.com/baristanunal/urban-ai-nonhuman-risks) | LLM pipeline mapping 257 urban AI systems × 262 organisms to risks, with counterfactual trait audits | GPT-4.1, OpenAI Batch API, GBIF |
-| [6D Pose with RGB-D Fusion](https://github.com/baristanunal/6DPose) | Two-stream pose network; ADD(S) accuracy on LineMod 4.9% → 81.8% | PyTorch, YOLOv8, ResNet-50 |
+| [6D Pose with RGB-D Fusion](https://github.com/baristanunal/6DPose) | Two-stream pose network that lifts ADD(S) accuracy on LineMod from 4.9% to 81.8% | PyTorch, YOLOv8, ResNet-50 |
 | [SAC vs TD3 on a Robotic Arm](https://github.com/baristanunal/sac-td3-her-pusher) | Deep RL study on MuJoCo Pusher, and when Hindsight Experience Replay hurts | PyTorch, Gymnasium |
-| [GeoControl API](https://github.com/baristanunal/geocontrol) | REST back end for sensor networks; 539 tests, 100% coverage, CI | TypeScript, Express, TypeORM, Jest |
-| [Contenta](https://contentateam.github.io/) | Ingredient-analysis app that flags allergens and additives; I led the 5-person team | Flutter, AWS Textract & Lambda, LLM |
+| [GeoControl API](https://github.com/baristanunal/geocontrol) | REST back end for sensor networks with 539 tests, 100% coverage and CI | TypeScript, Express, TypeORM, Jest |
+| [Contenta](https://contentateam.github.io/) | Ingredient-analysis app that flags allergens and additives. I led the 5-person team | Flutter, AWS Textract & Lambda, LLM |
 | [LandTiger Pac-Man](https://github.com/baristanunal/landtiger-pacman) | Interrupt-driven game in bare-metal C, no OS | C, ARM Cortex-M3 |
 
 <details>
@@ -36,7 +36,7 @@ Column already groups articles into short-lived event clusters. I'm researching 
 
 - [Sensitive Information Disclosure in ChatGPT](https://drive.google.com/drive/folders/1NED1cD0r0394IU9zR-BrXlvl_BTTluVl?usp=share_link): threat models for indirect prompt injection and a comparison of mitigations
 - [Stuff Happens](https://github.com/baristanunal/stuff-happens): full-stack card game (React, Express, SQLite)
-- [Erasmus Management System](https://github.com/baristanunal/CS319Project): Spring Boot + React app for Bilkent's Erasmus paperwork; led a team of 5
+- [Erasmus Management System](https://github.com/baristanunal/CS319Project): Spring Boot + React app for Bilkent's Erasmus paperwork, built by a team of 5 that I led
 - [KURBAG](https://github.com/baristanunal/CS353-Kurbag): professional networking web app (Flask, MySQL, React)
 - [Resource manager with deadlock avoidance](https://github.com/baristanunal/CS342-Project3) and [top-K words with processes and threads](https://github.com/baristanunal/CS342_Project1) in C
 - [BAM](https://github.com/baristanunal/CS315_Project): a small language for IoT devices with a Lex/Yacc parser
@@ -63,8 +63,8 @@ Column already groups articles into short-lived event clusters. I'm researching 
 
 ### 🌍 Off the keyboard
 
-- 🏆 1st in Bilkent at the P&G Case Trainer; international finalist at the TIMES Tournament (2023)
-- ♟️ 1st at the BEKO National Chess Tournament; 1st at the Izmir Go Tournament (2016)
+- 🏆 1st in Bilkent at the P&G Case Trainer and international finalist at the TIMES Tournament (2023)
+- ♟️ 1st at the BEKO National Chess Tournament and 1st at the Izmir Go Tournament (2016)
 - 🎬 1st prize at the TAKEV Short Film Festival
-- 🤝 IEEE VOL-E volunteer teaching students in rural schools; MUN chair and delegate
+- 🤝 IEEE VOL-E volunteer teaching students in rural schools, and MUN chair and delegate
 - 🗣️ Turkish (native) · English (IELTS 8.0) · German (B1) · Italian (A2)
