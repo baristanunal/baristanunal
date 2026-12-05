@@ -49,7 +49,7 @@ Column already groups articles into short-lived event clusters. I'm researching 
 | Role | Where | When |
 |---|---|---|
 | AI Researcher (M.Sc. thesis) | [Column](https://www.column.news/), Torino | Sep 2026 – now |
-| Frontend Developer Intern: Vue.js and TypeScript in a large codebase | Turboard, Ankara | Summer 2023 |
+| Frontend Developer Intern: Vue.js and TypeScript in a large codebase | [Turboard](https://turboard.com), Ankara | Summer 2023 |
 | VFX Software Engineer Intern: two VR mini-games in Unreal Engine (C++) | Cave Visual Effects, Izmir | Summer 2022 |
 
 ### 🎓 Education
